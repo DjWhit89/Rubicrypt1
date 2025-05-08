@@ -78,25 +78,32 @@ Flat rotation 4
 Module Rot_Num.py
 _init_ /rubex1/main.py
 
-pip-install [random.py, file.py, pyclbr.py,
-math.py, array.py, atexit.py, code.py, codeops.py, secrets.py, file input.py]
+import random.py
+import pyclbr.py
+import math.py
+import array.py
+import atexit.py
+import code.py
+import codeops.py
+import secrets.py
+import fileinput.py
 
-variable rot_num
-variable rot_enc()
-Variable even_num[]
-variable odd_numh[]
-variable odd_numl[]
-variable user.input()
-variable rube.enc()
-Import /rubix/rubixenc/rot_flat.py
+vars rot_num
+vars rot_enc()
+vars even_num[]
+vars odd_numh[]
+vars odd_numl[]
+vars user.input()
+vars rube.enc()
+__import__ /rubix/rubixenc/rot_flat.py
 
-Def Rot Num [i] :
+Def rot_num [i] :
 User.input.rot_enc[8,10,3,1,16,6,7,
 4,2,9,14,1]
-Even_Num() = rot_enc.print(2)
+even_Num() = rot_enc.print(2)
 even_num  list : [2, 4, 6,8, 10, 12, 14)
-Odd_NumH : 3 Rotation [9,11,13,15]
-Odd_ Num L : 1 Rotation [1,3,5,7]
+odd_numh : 3 Rotation [9,11,13,15]
+odd_numl : 1 Rotation [1,3,5,7]
 
 If user.rot_enc[:] = even_num
   return Rubix.enc(Row().ROT_num[2])
