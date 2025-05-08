@@ -6,16 +6,12 @@
 ##then layer init.py with main.py info followed by list of module files for tables
 ##rotations, newTablelayout, and binary print layout
 
-__build_class__.__name__() = rubixrot
 
-class rubixrot():
+__build_class__.__name__(rubixrot): # type: ignore
+
+def rubixrot() :
    
-__build_class__.__name__() = tblx
-def tblx
-    ##center table (normal Hex table 0-255)##
-def tblx1
-    tblx1()
-    #first table to right (New Hex Table 256-511)
+
 def tblx2
     tblx2()
     #second table to right (New Hex Table 512-767)
