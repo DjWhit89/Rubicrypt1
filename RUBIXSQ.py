@@ -6,36 +6,41 @@
 ##then layer init.py with main.py info followed by list of module files for tables
 ##rotations, newTablelayout, and binary print layout
 
-module rubixsq.py:
+__build_class__.__name__() = rubixrot
 
-__build_class__ rubixrota.flat
+class rubixrot():
+   
+__build_class__.__name__() = tblx
+def tblx
+    ##center table (normal Hex table 0-255)##
+def tblx1
+    tblx1()
+    #first table to right (New Hex Table 256-511)
+def tblx2
+    tblx2()
+    #second table to right (New Hex Table 512-767)
+def tblx3
+    tblx3()
+    #first table to left (New Hex table 768-1023)
+def tbly1
+    tbly1()
+    #first table above (New Hex Table 1024-1277)
+def tbly2
+    tbly2()
+    #first table below (New Hex Table 1278-1534)
 
-def rubixrota.flat():[class
 
-
-def
-    tbl_0 = center table (normal Hex table 0-255)
-   var.name tbl_X1
-    tbl_X1 = first table to right (New Hex Table 256-511)
-   var.name tbl_X2
-    tbl_X2 = second table to right (New Hex Table 512-767)
-   var.name tbl_neg_X1
-    tbl_neg_X1 = first table to left (New Hex table 768-1023)
-   var.name tbl_Y1
-    tbl_Y1 = first table above (New Hex Table 1024-1277)
-   var.name tbl_neg_Y1
-    tbl_neg_Y1 = first table below (New Hex Table 1278-1534)
-
-list tbl_0
-   def tbl_0()= {
-      
-      'row.1' : 'G0,H0,J0,K0,M0,N0,P0,R0,S0,T0,U0,V0,W0,X0,Y0,Z0',
-      'row.2' : 'G1,H1,J1,K1,M1,N1,P1,R1,S1,T1,U1,V1,W1,X1,Y1,Z1',
-      'row.3' : 'G2,H2,J2,K2,M2,N2,P2,R2,S2,T2,U2,V2,W2,X2,Y2,Z2',
-      'row.4' : 'G3,H3,J3,K3,M3,N3,P3,R3,S3,T3,U3,V3,W3,X3,Y3,Z3',
-      'row.5' : 'G4,H4,J4,K4,M4,N4,P4,R4,S4,T4,U4,V4,W4,X4,Y4,Z4',
-      'row.6' : 'G5,H5,J5,K5,M5,N5,P5,R5,S5,T5,U5,V5,W5,X5,Y5,Z5',
-      'row.7' : 'G6,H6,J6,K6,M6,N6,P6,R6,S6,T6,U6,V6,W6,X6,Y6,Z6',
+   
+class tblx
+   def tblx{}=
+      return 
+      tblx.row1() : [G0,H0,J0,K0,M0,N0,P0,R0,S0,T0,U0,V0,W0,X0,Y0,Z0],
+      tblx.row2() : [G1,H1,J1,K1,M1,N1,P1,R1,S1,T1,U1,V1,W1,X1,Y1,Z1],
+      'row.3' : [G2,H2,J2,K2,M2,N2,P2,R2,S2,T2,U2,V2,W2,X2,Y2,Z2],
+      'row.4' : 'G3,H3,J3,K3,M3,N3,P3,R3,S3,T3,U3,V3,W3,X3,Y3,Z3],
+      'row.5' : 'G4,H4,J4,K4,M4,N4,P4,R4,S4,T4,U4,V4,W4,X4,Y4,Z4],
+      'row.6' : 'G5,H5,J5,K5,M5,N5,P5,R5,S5,T5,U5,V5,W5,X5,Y5,Z5],
+      'row.7' : 'G6,H6,J6,K6,M6,N6,P6,R6,S6,T6,U6,V6,W6,X6,Y6,Z6],
       'row.8' : 'G7,H7,J7,K7,M7,N7,P7,R7,S7,T7,U7,V7,W7,X7,Y7,Z7',
       'row.9' : 'G8,H8,J8,K8,M8,N8,P8,R8,S8,T8,U8,V8,W8,X8,Y8,Z8',
       'row.10' : 'G9,H9,J9,K9,M9,N9,P9,R9,S9,T9,U9,V9,W9,X9,Y9,Z9',
@@ -44,11 +49,11 @@ list tbl_0
       'row.13' : 'GC,HC,JC,KC,MC,NC,PC,RC,SC,TC,UC,VC,WC,XC,YC,ZC',
       'row.14' : 'GD,HD,JD,KD,MD,ND,PD,RD,SD,TD,UD,VD,WD,XD,YD,ZD',
       'row.15' : 'GE,HE,JE,KE,ME,NE,PE,RE,SE,TE,UE,VE,WE,XE,YE,ZE',
-      'row.16' : 'GF,HF,JF,KF,MF,NF,PF,RF,SF,TF,UF,VF,WF,XF,YF,ZF'
+      'row.16' : 'GF,HF,JF,KF,MF,NF,PF,RF,SF,TF,UF,VF,WF,XF,YF,ZF')
 }
 
 def Flatrot1():{
- tbl_0[row.1(2,8,11)] = [global_var[func[dict(index)]]] #[global_var[func[dict(index)]]] is the next tables 1st row corresponding values
+ tblx.row1[input.r] = [global_var[func[dict(index)]]] #[global_var[func[dict(index)]]] is the next tables 1st row corresponding values
   clear(row.1)
   row.1[:] = row.x2[:]
 return row.1
@@ -75,35 +80,37 @@ Flat rotation 4
 
 
 
-Module Rot_Num.py
-_init_ /rubex1/main.py
+import random
+import pyclbr
+import math
+import array
+import atexit
+import code
+import codeops
+import secrets
+import fileinput
 
-import random.py
-import pyclbr.py
-import math.py
-import array.py
-import atexit.py
-import code.py
-import codeops.py
-import secrets.py
-import fileinput.py
+__build_class__.__name__() = rotenc
 
-vars rot_num
-vars rot_enc()
-vars even_num[]
-vars odd_numh[]
-vars odd_numl[]
-vars user.input()
-vars rube.enc()
+class rotenc()
+vars evennum
+vars oddnumh
+vars oddnuml
+vars 
+vars rubeenc
 __import__ /rubix/rubixenc/rot_flat.py
 
-Def rot_num [i] :
-User.input.rot_enc[8,10,3,1,16,6,7,
-4,2,9,14,1]
-even_Num() = rot_enc.print(2)
-even_num  list : [2, 4, 6,8, 10, 12, 14)
-odd_numh : 3 Rotation [9,11,13,15]
-odd_numl : 1 Rotation [1,3,5,7]
+def.class rotnum
+
+__build_class__ rotnum():
+rotnum(input.user.rotenc[8,10,3,1,16,6,7,
+4,2,9,14,1])
+def evennum():
+  print(rotenc[bool]);
+  if bool=True 
+evennum.array([]2,4,6,8,10,12,14)
+oddnumh : 3 Rotation [9,11,13,15]
+oddnuml : 1 Rotation [1,3,5,7]
 
 If user.rot_enc[:] = even_num
   return Rubix.enc(Row().ROT_num[2])
