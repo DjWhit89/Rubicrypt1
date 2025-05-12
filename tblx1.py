@@ -12,12 +12,12 @@ def class(row1) :
 
 
 def function(tblx1.list[]): 
-tblx1().list[] :
-def row1[G0,H0,J0,K0,M0,N0,P0,R0,S0,T0,U0,V0,W0,X0,Y0,Z0],
-if tblx1.row1[:] :
-    return{tblx1[:]} 
+tblx1.list[]
+def.list[]  row1[G0,H0,J0,K0,M0,N0,P0,R0,S0,T0,U0,V0,W0,X0,Y0,Z0],
+if tblx1.row1[] :,
 
-    tblx1.row2[:] [G1,H1,J1,K1,M1,N1,P1,R1,S1,T1,U1,V1,W1,X1,Y1,Z1],
+
+tblx1.row2[:] [G1,H1,J1,K1,M1,N1,P1,R1,S1,T1,U1,V1,W1,X1,Y1,Z1],
     tblx1.row3[:] [G2,H2,J2,K2,M2,N2,P2,R2,S2,T2,U2,V2,W2,X2,Y2,Z2],
     tblx1.row4[:] [G3,H3,J3,K3,M3,N3,P3,R3,S3,T3,U3,V3,W3,X3,Y3,Z3],
     tblx1.row5[:] [G4,H4,J4,K4,M4,N4,P4,R4,S4,T4,U4,V4,W4,X4,Y4,Z4],
