@@ -1,6 +1,2 @@
-tblx
-
-__build_class__.__name__(tblx):
-
-def tblx():
-    ##center table (normal Hex table 0-255)##
+def tblx() -> list:
+    return [[f"{(row * 16 + col):02X}" for col in range(16)] for row in range(16)]
